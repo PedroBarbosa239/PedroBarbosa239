@@ -1,13 +1,14 @@
-# Bonjour! I'm Pedro Barbosa
+# Bonjour! I'm Pedro Barbosa 
 
-- **Information Systems and Software Engineering Student at UFGD and Anhanguera University** — Brazil 🇧🇷
-- Graduated as an Internet Computing Technician from the Federal Institute of Mato Grosso do Sul (IFMS).
-- Passionate about **Web Development**, **Software Engineering**, and **Technology Education**.
-- Constantly learning and building projects that combine creativity and code.
+- **Software Engineer** — Graduated from Anhanguera University.
+- **Information Systems Student at UFGD** — Brazil 🇧🇷
+- Graduated as an **Internet Computing Technician** from the Federal Institute of Mato Grosso do Sul (IFMS).
+- Passionate about **Software Engineering, Backend Development, Artificial Intelligence, and Data Science**.
+- Constantly learning and building projects that combine research, innovation, and code.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 ### Languages
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7E018?style=for-the-badge&logo=javascript&logoColor=black)
